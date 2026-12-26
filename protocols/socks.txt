@@ -3,8 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — socks — 3 configs
+# @Raydikalx — socks — 5 configs
 # --- below: schemes sing-box cannot parse (skipped by Hiddify) ---
-socks5://47.75.116.41:10800#HK 🇭🇰 | @Raydikalx | F2F44B
-socks://Og%3D%3D@144.91.111.48:1088#DE 🇩🇪 | @Raydikalx | F1AFCC
-socks://TV9ZT1VfRDpQcml2YXRl@pl1.cactussstp.com:1080#PL 🇵🇱 | @Raydikalx | 4AF5BC
+socks5://57.128.231.218:1007#PL 🇵🇱 | @Raydikalx | BCD96A
+socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.186:62000#TH 🇹🇭 | @Raydikalx | 51F393
+socks5://KUs4xRXd:480w0Yy4@221.133.22.51:62000#VN 🇻🇳 | @Raydikalx | DBC419
+socks5://socks:pLBgZ2mOWDopvTI6CUWu5ZkI@2.26.204.46:31003#HK 🇭🇰 | @Raydikalx | 20D2EA
+socks5://x0dM1dTw:ZWCdC3C1@103.248.150.166:42000#JP 🇯🇵 | @Raydikalx | 95DFE9
